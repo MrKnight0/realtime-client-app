@@ -18,7 +18,7 @@ export default defineConfig({
         background_color: '#111827',
         display: 'standalone',
         scope: '/',
-        start_url: '/',
+        start_url: 'https://realtime-client-kev121ode-emanuel-joms-projects.vercel.app/',
         icons: [
           {
             src: '/pwa-192x192.png',
